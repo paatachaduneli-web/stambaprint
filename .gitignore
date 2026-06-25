@@ -1,0 +1,7 @@
+# ლოკალური მონაცემები — GitHub-ზე არ აიტვირთება
+data/
+backup/
+*.log
+__pycache__/
+*.pyc
+.DS_Store

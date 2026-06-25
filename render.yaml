@@ -1,0 +1,22 @@
+# Render Blueprint — სტამბის კალკულაცია
+# ეს ფაილი ეუბნება Render-ს როგორ გაუშვას აპლიკაცია.
+services:
+  - type: web
+    name: stambis-kalkulacia
+    runtime: python
+    plan: free
+    branch: main
+    buildCommand: ""
+    startCommand: python server.py
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12"
+      - key: RENDER
+        value: "1"
+    # --- მუდმივი დისკი (მონაცემები რომ არ წაიშალოს) ---
+    # უფასო ტარიფზე დისკი არ მუშაობს. ფასიანზე გადასვლის შემდეგ
+    # მოხსენი კომენტარი ქვემოთ და დაამატე DATA_DIR ცვლადი = /var/data
+    # disk:
+    #   name: data
+    #   mountPath: /var/data
+    #   sizeGB: 1
